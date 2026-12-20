@@ -46,3 +46,7 @@ uv pip install --python .venv/bin/python -e .
 ```bash
 .venv/bin/python -m unittest discover -s tests -v
 ```
+
+## 许可与致谢
+
+MIT License，见 [LICENSE](LICENSE) 与 [NOTICE.md](NOTICE.md)。
